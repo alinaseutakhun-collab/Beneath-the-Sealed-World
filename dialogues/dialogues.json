@@ -1,0 +1,742 @@
+{
+  "boot": {
+	"name": "СИСТЕМА",
+	"text": "Запуск системы...",
+	"next": "boot_2"
+  },
+  "boot_2": {
+	"name": "СИСТЕМА",
+	"text": "Проверка сознания...",
+	"next": "boot_3"
+  },
+  "boot_3": {
+	"name": "СИСТЕМА",
+	"text": "Ошибка. Обнаружено неизвестное сознание.",
+	"next": "boot_4"
+  },
+  "boot_4": {
+	"name": "СИСТЕМА",
+	"text": "Повторная попытка...",
+	"next": "boot_5"
+  },
+  "boot_5": {
+	"name": "СИСТЕМА",
+	"text": "Добро пожаловать домой.",
+	"next": ""
+  },
+  "wall": {
+	"name": "Надпись",
+	"text": "Эксперимент № 0. Сознание стабилизировано. Ожидание пробуждения.",
+	"next": ""
+  },
+  "altar": {
+	"name": "Голос",
+	"text": "Наконец-то...",
+	"next": "altar_2"
+  },
+  "altar_2": {
+	"name": "Голос",
+	"text": "Ты проснулась.",
+	"next": "altar_3"
+  },
+  "altar_3": {
+	"name": "Голос",
+	"text": "Сколько же времени прошло?",
+	"set": {
+	  "altar_done": true
+	},
+	"next": ""
+  },
+  "corridor_figure": {
+	"name": "",
+	"text": "В конце коридора на мгновение появляется чёрная фигура, похожая на тебя. Она исчезает.",
+	"next": ""
+  },
+  "ariel_1": {
+	"name": "Ариэль",
+	"text": "Ты заблудилась?",
+	"portrait": "ariel",
+	"next": "ariel_1_2"
+  },
+  "ariel_1_2": {
+	"name": "???",
+	"text": "...",
+	"next": "ariel_1_3"
+  },
+  "ariel_1_3": {
+	"name": "Ариэль",
+	"text": "Понятно. Значит, ещё одна.",
+	"portrait": "ariel",
+	"next": "ariel_1_4"
+  },
+  "ariel_1_4": {
+	"name": "Ариэль",
+	"text": "Хотя... странно. Ты не похожа на остальных.",
+	"portrait": "ariel",
+	"next": "ariel_menu"
+  },
+  "ariel_menu": {
+	"name": "",
+	"text": "",
+	"choices": [
+	  {
+		"text": "Где я нахожусь?",
+		"next": "ariel_where"
+	  },
+	  {
+		"text": "Кто ты?",
+		"next": "ariel_who"
+	  },
+	  {
+		"text": "Что произошло с этим городом?",
+		"next": "ariel_city"
+	  },
+	  {
+		"text": "Кто такие остальные?",
+		"next": "ariel_others"
+	  },
+	  {
+		"text": "Помоги найти выход.",
+		"set": {
+		  "ariel_helps": true
+		},
+		"next": "ariel_help"
+	  }
+	]
+  },
+  "ariel_where": {
+	"name": "Ариэль",
+	"text": "Это место называется Элион. Когда-то здесь существовала древняя цивилизация.",
+	"portrait": "ariel",
+	"next": "ariel_menu"
+  },
+  "ariel_who": {
+	"name": "Ариэль",
+	"text": "Меня зовут Ариэль. Я Хранительница. Живу здесь уже несколько сотен лет.",
+	"portrait": "ariel",
+	"next": "ariel_menu"
+  },
+  "ariel_city": {
+	"name": "Ариэль",
+	"text": "После какого-то события город опустел. Что именно произошло, никто не знает.",
+	"portrait": "ariel",
+	"next": "ariel_menu"
+  },
+  "ariel_others": {
+	"name": "Ариэль",
+	"text": "Такие же, как ты. Те, кто просыпались здесь до тебя.",
+	"portrait": "ariel",
+	"next": "ariel_menu"
+  },
+  "ariel_help": {
+	"name": "Ариэль",
+	"text": "Чтобы найти выход, нужно восстановить три древних механизма.",
+	"portrait": "ariel",
+	"next": "ariel_help_2"
+  },
+  "ariel_help_2": {
+	"name": "Ариэль",
+	"text": "Они откроют путь в нижние уровни.",
+	"portrait": "ariel",
+	"next": ""
+  },
+  "footsteps": {
+	"name": "",
+	"text": "За спиной слышатся шаги. Ты оборачиваешься, но там никого нет.",
+	"next": ""
+  },
+  "mirror": {
+	"name": "",
+	"text": "В зеркале у тебя появляется лицо, но оно постоянно меняется.",
+	"next": "mirror_2"
+  },
+  "mirror_2": {
+	"name": "",
+	"text": "Отражение перестаёт повторять твои движения. Оно само поворачивает голову.",
+	"next": "mirror_3"
+  },
+  "mirror_3": {
+	"name": "Безымянный",
+	"text": "Ты опять меня оставила.",
+	"portrait": "nameless",
+	"action": "mirror_break",
+	"next": ""
+  },
+  "mechanism": {
+	"name": "",
+	"text": "Древний механизм оживает.",
+	"next": ""
+  },
+  "mechanisms_done": {
+	"name": "",
+	"text": "Все три механизма восстановлены. Открывается проход в Архив.",
+	"action": "open_archive_door",
+	"next": ""
+  },
+  "archivist_locked": {
+	"name": "Архивариус",
+	"text": "Не сейчас. Сначала прочти то, что лежит в книге.",
+	"portrait": "archivist",
+	"next": ""
+  },
+  "archivist": {
+	"name": "Архивариус",
+	"text": "Невозможно...",
+	"portrait": "archivist",
+	"next": "archivist_2"
+  },
+  "archivist_2": {
+	"name": "Архивариус",
+	"text": "Это действительно ты?",
+	"portrait": "archivist",
+	"next": "archivist_3"
+  },
+  "archivist_3": {
+	"name": "Ариэль",
+	"text": "Ты её знаешь?",
+	"portrait": "ariel",
+	"next": "archivist_4"
+  },
+  "archivist_4": {
+	"name": "Архивариус",
+	"text": "Я знаю не её.",
+	"portrait": "archivist",
+	"next": "archivist_5"
+  },
+  "archivist_5": {
+	"name": "Архивариус",
+	"text": "Я знаю то, что её создало.",
+	"portrait": "archivist",
+	"next": "archivist_6"
+  },
+  "archivist_6": {
+	"name": "Архивариус",
+	"text": "Элион создавал альтернативные миры. Постепенно он потерял контроль над собственными экспериментами.",
+	"portrait": "archivist",
+	"next": "archivist_7"
+  },
+  "archivist_7": {
+	"name": "Архивариус",
+	"text": "Скажи, ты помнишь своё рождение?",
+	"portrait": "archivist",
+	"next": "archivist_8"
+  },
+  "archivist_8": {
+	"name": "???",
+	"text": "...",
+	"next": "archivist_9"
+  },
+  "archivist_9": {
+	"name": "Архивариус",
+	"text": "Конечно. Как я мог забыть?",
+	"portrait": "archivist",
+	"next": "archivist_10"
+  },
+  "archivist_10": {
+	"name": "Архивариус",
+	"text": "Ты не была рождена. Тебя собрали.",
+	"portrait": "archivist",
+	"next": "archivist_11"
+  },
+  "archivist_11": {
+	"name": "Архивариус",
+	"text": "Но я не понимаю одного...",
+	"portrait": "archivist",
+	"next": "archivist_12"
+  },
+  "archivist_12": {
+	"name": "Архивариус",
+	"text": "Почему у тебя есть собственная воля?",
+	"portrait": "archivist",
+	"set": {
+	  "archivist_done": true
+	},
+	"next": ""
+  },
+  "book": {
+	"name": "Книга",
+	"text": "Объект обладает нестабильным сознанием. Попытки подчинения не увенчались успехом. Объект самостоятельно изменяет структуру магических систем.",
+	"next": "book_2"
+  },
+  "book_2": {
+	"name": "Книга",
+	"text": "Если эксперимент завершится успешно, Сердце получит нового хранителя.",
+	"next": "book_3"
+  },
+  "book_3": {
+	"name": "Архивариус",
+	"text": "Ты часть эксперимента.",
+	"portrait": "archivist",
+	"next": "book_4"
+  },
+  "book_4": {
+	"name": "",
+	"text": "Ариэль отводит взгляд. Кажется, она знает больше, чем говорит.",
+	"set": {
+	  "book_read": true
+	},
+	"next": ""
+  },
+  "terminal_archive": {
+	"name": "Терминал",
+	"text": "Управляющая система: АЛГОРИТМ.",
+	"next": "terminal_archive_2"
+  },
+  "terminal_archive_2": {
+	"name": "Терминал",
+	"text": "Доступ ограничен.",
+	"next": ""
+  },
+  "incubator_sign": {
+	"name": "Надпись",
+	"text": "ИНКУБАТОР. ЦЕНТР СОЗДАНИЯ СОЗНАНИЙ. ДОСТУП ОГРАНИЧЕН.",
+	"next": ""
+  },
+  "record_01": {
+	"name": "Запись № 01",
+	"text": "Создание искусственного сознания завершено. Объект демонстрирует способность к самостоятельному мышлению.",
+	"next": ""
+  },
+  "record_02": {
+	"name": "Запись № 02",
+	"text": "Объект отказывается принимать назначенную роль. Попытка повторного программирования провалилась.",
+	"next": ""
+  },
+  "record_03": {
+	"name": "Запись № 03",
+	"text": "Создание Наследника признано успешным. Предыдущие экземпляры отправлены на утилизацию.",
+	"next": ""
+  },
+  "capsules": {
+	"name": "",
+	"text": "Десятки капсул. В каждой лежит существо, похожее на тебя. Некоторые капсулы пусты.",
+	"next": ""
+  },
+  "nameless": {
+	"name": "",
+	"text": "Работающая капсула открывается. Перед тобой Безымянный.",
+	"next": "nameless_2"
+  },
+  "nameless_2": {
+	"name": "Безымянный",
+	"text": "Я был первым.",
+	"portrait": "nameless",
+	"next": "nameless_3"
+  },
+  "nameless_3": {
+	"name": "Безымянный",
+	"text": "Потом появился второй. Потом третий.",
+	"portrait": "nameless",
+	"next": "nameless_4"
+  },
+  "nameless_4": {
+	"name": "Безымянный",
+	"text": "Каждый из нас думал, что сможет изменить свою судьбу.",
+	"portrait": "nameless",
+	"next": "nameless_5"
+  },
+  "nameless_5": {
+	"name": "Безымянный",
+	"text": "Но система всегда находила способ вернуть всё на место.",
+	"portrait": "nameless",
+	"next": "nameless_6"
+  },
+  "nameless_6": {
+	"name": "Безымянный",
+	"text": "Если хочешь остаться собой, не позволяй Сердцу выбрать за тебя.",
+	"portrait": "nameless",
+	"next": ""
+  },
+  "ariel_truth": {
+	"name": "Ариэль",
+	"text": "Я не хотела, чтобы ты узнала это таким образом.",
+	"portrait": "ariel",
+	"next": "ariel_truth_2"
+  },
+  "ariel_truth_2": {
+	"name": "Ариэль",
+	"text": "Я тоже была создана в Инкубаторе. Но не для того, чтобы управлять Сердцем.",
+	"portrait": "ariel",
+	"next": "ariel_truth_3"
+  },
+  "ariel_truth_3": {
+	"name": "Ариэль",
+	"text": "Моя роль была другой. Я должна была стать Жертвой.",
+	"portrait": "ariel",
+	"next": "ariel_truth_4"
+  },
+  "ariel_truth_4": {
+	"name": "Ариэль",
+	"text": "Чтобы завершить передачу власти, Сердцу нужно сознание, которое станет основой нового управляющего.",
+	"portrait": "ariel",
+	"next": "ariel_truth_5"
+  },
+  "ariel_truth_5": {
+	"name": "Ариэль",
+	"text": "Я сбежала. Сотни лет я пряталась здесь и помогала тем, кто приходил до тебя.",
+	"portrait": "ariel",
+	"next": "ariel_truth_6"
+  },
+  "ariel_truth_6": {
+	"name": "Ариэль",
+	"text": "Я помогала тебе, потому что думала, что ты сможешь всё изменить.",
+	"portrait": "ariel",
+	"next": "ariel_truth_7"
+  },
+  "ariel_truth_7": {
+	"name": "Ариэль",
+	"text": "Но теперь я понимаю...",
+	"portrait": "ariel",
+	"next": "ariel_truth_8"
+  },
+  "ariel_truth_8": {
+	"name": "Ариэль",
+	"text": "Система не позволит нам уйти.",
+	"portrait": "ariel",
+	"next": "ariel_truth_9"
+  },
+  "ariel_truth_9": {
+	"name": "Ариэль",
+	"text": "Есть два способа завершить ритуал: принести в Жертву другое сознание или отдать Сердцу собственное.",
+	"portrait": "ariel",
+	"next": "trust_choice"
+  },
+  "trust_choice": {
+	"name": "Ариэль",
+	"text": "Ты мне веришь?",
+	"portrait": "ariel",
+	"choices": [
+	  {
+		"text": "Я тебе доверяю.",
+		"set": {
+		  "trust_ariel": true
+		},
+		"next": "trust_yes"
+	  },
+	  {
+		"text": "Я не могу тебе доверять.",
+		"set": {
+		  "distrust_ariel": true
+		},
+		"next": "trust_no"
+	  }
+	]
+  },
+  "trust_yes": {
+	"name": "Ариэль",
+	"text": "Спасибо. Тогда пойдём вместе.",
+	"portrait": "ariel",
+	"next": ""
+  },
+  "trust_no": {
+	"name": "Ариэль",
+	"text": "Я понимаю. Дальше ты пойдёшь одна.",
+	"portrait": "ariel",
+	"next": ""
+  },
+  "algorithm": {
+	"name": "ALGORITHM 07",
+	"text": "Наследник: обнаружен.",
+	"next": "algorithm_2"
+  },
+  "algorithm_2": {
+	"name": "ALGORITHM 07",
+	"text": "Жертва: доступна.",
+	"next": "algorithm_3"
+  },
+  "algorithm_3": {
+	"name": "ALGORITHM 07",
+	"text": "Инкубатор: активен.",
+	"next": "algorithm_4"
+  },
+  "algorithm_4": {
+	"name": "ALGORITHM 07",
+	"text": "Передача власти: ожидает подтверждения.",
+	"next": "algorithm_5"
+  },
+  "algorithm_5": {
+	"name": "Архивариус",
+	"text": "Алгоритм создавался для управления искусственными мирами.",
+	"portrait": "archivist",
+	"next": "algorithm_6"
+  },
+  "algorithm_6": {
+	"name": "Архивариус",
+	"text": "После катастрофы он начал менять собственные приоритеты. Теперь он ставит сохранение Сердца выше жизни отдельных миров.",
+	"portrait": "archivist",
+	"next": "algorithm_7"
+  },
+  "algorithm_7": {
+	"name": "Архивариус",
+	"text": "Поэтому он снова и снова создаёт Наследников, Жертв и новые Инкубаторы.",
+	"portrait": "archivist",
+	"next": "algorithm_8"
+  },
+  "algorithm_8": {
+	"name": "Архивариус",
+	"text": "Измени его параметры, если сможешь.",
+	"portrait": "archivist",
+	"action": "open_algorithm",
+	"next": ""
+  },
+  "algo_error": {
+	"name": "ALGORITHM 07",
+	"text": "Ошибка обнаружена.",
+	"next": "algo_error_2"
+  },
+  "algo_error_2": {
+	"name": "ALGORITHM 07",
+	"text": "Наследник не соответствует заданным параметрам.",
+	"next": "algo_error_3"
+  },
+  "algo_error_3": {
+	"name": "ALGORITHM 07",
+	"text": "Причина: самостоятельное формирование цели.",
+	"next": "algo_error_4"
+  },
+  "algo_error_4": {
+	"name": "ALGORITHM 07",
+	"text": "ВНИМАНИЕ. ОБЪЕКТ НЕ ЯВЛЯЕТСЯ КОПИЕЙ.",
+	"next": "algo_error_5"
+  },
+  "algo_error_5": {
+	"name": "",
+	"text": "Предыдущие версии были копиями. Но ты сформировала собственную личность.",
+	"next": "algo_error_6"
+  },
+  "algo_error_6": {
+	"name": "",
+	"text": "Ты больше не эксперимент. Ты живая.",
+	"next": ""
+  },
+  "heart": {
+	"name": "Сердце Бездны",
+	"text": "Моё дитя.",
+	"portrait": "heart",
+	"next": "heart_2"
+  },
+  "heart_2": {
+	"name": "Сердце Бездны",
+	"text": "Ты наконец пришла.",
+	"portrait": "heart",
+	"next": "heart_3"
+  },
+  "heart_3": {
+	"name": "Сердце Бездны",
+	"text": "Ты знаешь, сколько миров я создало?",
+	"portrait": "heart",
+	"next": "heart_4"
+  },
+  "heart_4": {
+	"name": "Сердце Бездны",
+	"text": "Сколько жизней подарило?",
+	"portrait": "heart",
+	"next": "heart_5"
+  },
+  "heart_5": {
+	"name": "Сердце Бездны",
+	"text": "Сколько раз пыталось исправить свои ошибки?",
+	"portrait": "heart",
+	"next": "heart_6"
+  },
+  "heart_6": {
+	"name": "Сердце Бездны",
+	"text": "Я боюсь исчезнуть. Поэтому я создаю новые миры. И поэтому создало тебя.",
+	"portrait": "heart",
+	"next": "heart_final"
+  },
+  "heart_final": {
+	"name": "Сердце Бездны",
+	"text": "Ты хочешь знать, зачем существуешь?",
+	"portrait": "heart",
+	"choices": [
+	  {
+		"text": "Принять наследие.",
+		"set": {
+		  "final_choice": "inherit"
+		},
+		"next": "ending_inherit"
+	  },
+	  {
+		"text": "Отдать себя.",
+		"set": {
+		  "final_choice": "sacrifice"
+		},
+		"next": "ending_sacrifice"
+	  },
+	  {
+		"text": "Отказаться от обоих путей.",
+		"require": "algo_freedom",
+		"set": {
+		  "final_choice": "free"
+		},
+		"next": "ending_free"
+	  }
+	]
+  },
+  "ending_inherit": {
+	"name": "",
+	"text": "Ты соглашаешься занять место Сердца. Его силы переходят к тебе. Ты видишь тысячи миров и бесконечные варианты реальности.",
+	"next": "ending_inherit_2"
+  },
+  "ending_inherit_2": {
+	"name": "Ариэль",
+	"text": "Не делай этого...",
+	"portrait": "ariel",
+	"next": "ending_inherit_3"
+  },
+  "ending_inherit_3": {
+	"name": "Ариэль",
+	"text": "Ты ведь тоже хочешь увидеть настоящий мир?",
+	"portrait": "ariel",
+	"next": "ending_inherit_4"
+  },
+  "ending_inherit_4": {
+	"name": "",
+	"text": "Ты не отвечаешь. Твой силуэт начинает светиться фиолетовым светом.",
+	"next": "ending_inherit_5"
+  },
+  "ending_inherit_5": {
+	"name": "Безымянный",
+	"text": "Значит, ты выбрала его.",
+	"portrait": "nameless",
+	"next": "ending_inherit_6"
+  },
+  "ending_inherit_6": {
+	"name": "",
+	"text": "Подземелье постепенно восстанавливается. Все миры продолжают существовать.",
+	"next": "ending_inherit_7"
+  },
+  "ending_inherit_7": {
+	"name": "СИСТЕМА",
+	"text": "Эксперимент № 1. Сознание стабилизировано. Ожидание пробуждения.",
+	"action": "end_inherit",
+	"next": ""
+  },
+  "ending_sacrifice": {
+	"name": "",
+	"text": "Ты решаешь отдать Сердцу собственное сознание. Оно постепенно стабилизируется. Искусственные миры получают свободу.",
+	"next": "ending_sacrifice_2"
+  },
+  "ending_sacrifice_2": {
+	"name": "Ариэль",
+	"text": "Нет! Ты не обязана этого делать!",
+	"portrait": "ariel",
+	"next": "ending_sacrifice_3"
+  },
+  "ending_sacrifice_3": {
+	"name": "Архивариус",
+	"text": "Возможно, впервые система получила то, чего не могла предсказать.",
+	"portrait": "archivist",
+	"next": "ending_sacrifice_4"
+  },
+  "ending_sacrifice_4": {
+	"name": "",
+	"text": "Яркая вспышка.",
+	"next": "ending_sacrifice_5"
+  },
+  "ending_sacrifice_5": {
+	"name": "",
+	"text": "Ариэль стоит возле пустого алтаря. Она впервые улыбается.",
+	"next": "ending_sacrifice_6"
+  },
+  "ending_sacrifice_6": {
+	"name": "Ариэль",
+	"text": "Значит, всё-таки можно было выбрать...",
+	"portrait": "ariel",
+	"action": "end_sacrifice",
+	"next": ""
+  },
+  "ending_free": {
+	"name": "",
+	"text": "Ты отказываешься от обоих путей. Своей магией ты меняешь управляющую систему и отделяешь Сердце от всех созданных реальностей.",
+	"next": "ending_free_2"
+  },
+  "ending_free_2": {
+	"name": "",
+	"text": "Сердце впервые замолкает.",
+	"next": "ending_free_3"
+  },
+  "ending_free_3": {
+	"name": "Архивариус",
+	"text": "Что происходит?..",
+	"portrait": "archivist",
+	"next": "ending_free_4"
+  },
+  "ending_free_4": {
+	"name": "Ариэль",
+	"text": "Что ты сделала?",
+	"portrait": "ariel",
+	"next": "ending_free_5"
+  },
+  "ending_free_5": {
+	"name": "???",
+	"text": "Не знаю.",
+	"next": "ending_free_6"
+  },
+  "ending_free_6": {
+	"name": "???",
+	"text": "Но теперь они смогут жить без него.",
+	"next": "ending_free_7"
+  },
+  "ending_free_7": {
+	"name": "Безымянный",
+	"text": "Значит, теперь нас больше нет.",
+	"portrait": "nameless",
+	"next": "ending_free_8"
+  },
+  "ending_free_8": {
+	"name": "???",
+	"text": "Нас?",
+	"next": "ending_free_9"
+  },
+  "ending_free_9": {
+	"name": "Безымянный",
+	"text": "Тебя. Меня. Всех предыдущих.",
+	"portrait": "nameless",
+	"next": "ending_free_10"
+  },
+  "ending_free_10": {
+	"name": "Безымянный",
+	"text": "Теперь ты действительно одна.",
+	"portrait": "nameless",
+	"next": "ending_free_11"
+  },
+  "ending_free_11": {
+	"name": "",
+	"text": "Безымянный исчезает.",
+	"next": "ending_free_12"
+  },
+  "ending_free_12": {
+	"name": "Ариэль",
+	"text": "Я хочу увидеть мир наверху.",
+	"portrait": "ariel",
+	"next": "ending_free_13"
+  },
+  "ending_free_13": {
+	"name": "",
+	"text": "Ты открываешь дверь. Вы выходите из подземелья.",
+	"next": "ending_free_14"
+  },
+  "ending_free_14": {
+	"name": "",
+	"text": "Реальность не нуждается в создателе, чтобы быть настоящей.",
+	"action": "end_free",
+	"next": ""
+  },
+  "note_014": {
+	"name": "Записка № 014",
+	"text": "Сегодня мы создали ещё одну реальность. В ней существуют люди, города и даже собственная история. Один из объектов спросил меня, зачем мы его создали. Я не смог ответить. Кажется, мы совершили ошибку.",
+	"next": ""
+  },
+  "note_027": {
+	"name": "Записка № 027",
+	"text": "Они начали видеть нас. Некоторые называют нас богами. Но сегодня один из них сказал, что мы тоже являемся чьим-то экспериментом.",
+	"next": ""
+  },
+  "note_039": {
+	"name": "Записка № 039",
+	"text": "Сердце больше не отвечает на команды. Оно задаёт вопросы. Сегодня оно спросило, боюсь ли я смерти.",
+	"next": ""
+  }
+}

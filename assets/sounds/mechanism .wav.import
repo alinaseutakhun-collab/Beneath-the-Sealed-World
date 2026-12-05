@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c2ye26n0e11xs"
+path="res://.godot/imported/mechanism .wav-44ffdacc460a2f74f0f52a28fb5e090c.sample"
+
+[deps]
+
+source_file="res://assets/sounds/mechanism .wav"
+dest_files=["res://.godot/imported/mechanism .wav-44ffdacc460a2f74f0f52a28fb5e090c.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=2
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
