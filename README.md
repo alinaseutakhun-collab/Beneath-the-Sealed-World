@@ -88,6 +88,26 @@ project.godot
 
 **Дальше:** достроить Архив и Инкубатор, подключить финал, перенести всю графику в игру, добавить музыку и меню.
 
+## Ресурсы и благодарности
+
+- **Движок:** [Godot Engine](https://godotengine.org) 4, лицензия MIT.
+- **Графика:** вся графика (фоны, персонажи, предметы, арты концовок и боссов) создана с помощью нейросети ChatGPT (OpenAI) по описаниям команды и затем обработана для игры.
+- **Код:** написан командой с помощью ИИ-ассистента Claude (Anthropic).
+- **Звуки** ([Freesound](https://freesound.org)); CC0 — [Creative Commons Zero](https://creativecommons.org/publicdomain/zero/1.0/):
+
+| Звук | Автор | Лицензия |
+|---|---|---|
+| [Deep Depths Echoes Cry Wailing](https://freesound.org/s/688003/) | Arcana23 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+| [The Inn of the Last Home](https://freesound.org/s/725830/) | Rodeoclash | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+| [dark soundscape 138bpm loop](https://freesound.org/s/176395/) | fawkes027 | см. страницу звука |
+| [PaperWariations-001](https://freesound.org/s/406401/) | kretopi | см. страницу звука |
+| [book open](https://freesound.org/s/833349/) | benjii1 | см. страницу звука |
+| [PaperWariations-003](https://freesound.org/s/406400/) | kretopi | CC0 |
+| [FootSteps in a Concrete Corridor 2](https://freesound.org/s/167686/) | cris | CC0 |
+| [Locking or unlocking door](https://freesound.org/s/791845/) | randbsoundbites | CC0 |
+| [Slash](https://freesound.org/s/442903/) | qubodup | CC0 |
+| [Bricks/Stones/Rocks/Gravel Falling](https://freesound.org/s/567249/) | iwanPlays | CC0 |
+
 ## Команда Epilogue
 
 - **Сейтахун Іңкәр** — звук, музыка, меню и настройки, часть кода
