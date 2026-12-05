@@ -99,9 +99,9 @@ project.godot
 |---|---|---|
 | [Deep Depths Echoes Cry Wailing](https://freesound.org/s/688003/) | Arcana23 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | [The Inn of the Last Home](https://freesound.org/s/725830/) | Rodeoclash | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
-| [dark soundscape 138bpm loop](https://freesound.org/s/176395/) | fawkes027 | см. страницу звука |
-| [PaperWariations-001](https://freesound.org/s/406401/) | kretopi | см. страницу звука |
-| [book open](https://freesound.org/s/833349/) | benjii1 | см. страницу звука |
+| [dark soundscape 138bpm loop](https://freesound.org/s/176395/) | fawkes027 | CC0 |
+| [PaperWariations-001](https://freesound.org/s/406401/) | kretopi | CC0 |
+| [book open](https://freesound.org/s/833349/) | benjii1 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [PaperWariations-003](https://freesound.org/s/406400/) | kretopi | CC0 |
 | [FootSteps in a Concrete Corridor 2](https://freesound.org/s/167686/) | cris | CC0 |
 | [Locking or unlocking door](https://freesound.org/s/791845/) | randbsoundbites | CC0 |
